@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-api-rest-example",
+  "version": "1.0.0",
+  "description": "API REST básica de gestión de tareas - Ejemplo del Capítulo 6",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3"
+  }
+}
